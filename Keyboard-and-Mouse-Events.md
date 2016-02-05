@@ -120,7 +120,7 @@
 
 ### Mouse Buttons
 
-    	Keys.BTN_LEFT
+    Keys.BTN_LEFT
 	Keys.BTN_RIGHT
 	Keys.BTN_MIDDLE
 	Keys.BTN_SIDE
@@ -128,7 +128,7 @@
 
 ### Mouse Movements
 
-    	Rels.REL_X
+    Rels.REL_X
 	Rels.REL_Y
 	Rels.REL_WHEEL
 	Rels.REL_HWHEEL
