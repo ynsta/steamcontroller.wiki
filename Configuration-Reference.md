@@ -1,0 +1,8 @@
+This is a simple reference to help you quickly find the methods you need to create your custom config.
+
+Keyboard and Mouse Events  
+XBox Controller Events  
+Steam Controller Events  
+Configuration Methods  
+
+For an example see sc-xbox.py and sc-desktop.py.
