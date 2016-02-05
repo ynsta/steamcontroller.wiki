@@ -2,7 +2,7 @@ This is a simple reference to help you quickly find the methods you need to crea
 
 [Keyboard and Mouse Events](https://github.com/ynsta/steamcontroller/wiki/Keyboard-and-Mouse-Events)  
 XBox Controller Events  
-Steam Controller Events  
+[Steam Controller Events](https://github.com/ynsta/steamcontroller/wiki/Steam-Controller-Events)  
 Configuration Methods  
 
 For an example see sc-xbox.py and sc-desktop.py.
